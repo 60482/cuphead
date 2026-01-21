@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cuphead — Prototype (fan-made)</title>
+  <meta name="description" content="Phaser 3 prototype: player, shooting, simple boss. Placeholder art only." />
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.min.js"></script>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Cuphead — Prototype (fan-made)</h1>
+    <p class="note">Placeholder art only. Do not use copyrighted assets.</p>
+    <div id="game-container"></div>
+    <div id="ui">
+      <button id="restart">Restart</button>
+      <span id="status"></span>
+    </div>
+  </div>
+  <script src="src/main.js"></script>
+</body>
+</html>
